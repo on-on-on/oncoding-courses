@@ -1,0 +1,14 @@
+/* 메뉴 글자. 처음 화면과 모든 안내 페이지가 같이 쓴다. 크기를 바꾸고 싶으면 이 파일만 고친다 */
+aside#menu>*{flex-shrink:0}
+aside#menu .s a{font-size:inherit}
+aside#menu .k{font-size:clamp(20px,1.6vw,26px);font-weight:600;line-height:2;letter-spacing:-.02em}
+aside#menu .k.on{text-decoration-thickness:2px;text-underline-offset:.32em}
+aside#menu .in{font-size:15px;padding:0 0 8px;min-height:0;line-height:1.6;opacity:.86}
+aside#menu .s{font-size:16px;font-weight:500;line-height:1.55;margin-top:18px;padding-top:20px;gap:12px}
+aside#menu .c0 small{font-size:13px}
+aside#menu .c0 a{font-size:20px;font-weight:600;line-height:1.5}
+aside#menu .c0 .tk{font-size:16px;font-weight:500;margin-top:6px}
+@media(max-height:860px){aside#menu .s{display:grid;grid-template-columns:auto auto;justify-content:start;gap:12px 40px}}
+@media(max-height:680px){aside#menu .k{font-size:19px;line-height:1.8}aside#menu .s{margin-top:12px;padding-top:14px;gap:10px 40px}}
+@media(max-height:680px) and (min-width:900px){aside#menu{padding-top:88px}}
+@media(max-height:560px){aside#menu{padding-top:62px;overflow-y:auto}aside#menu .k{font-size:17px;line-height:1.42}aside#menu .k.on{text-underline-offset:.2em}aside#menu .in{font-size:14px;padding:0 0 4px}aside#menu .s{display:flex;flex-direction:row;flex-wrap:wrap;font-size:15px;margin-top:8px;padding-top:10px;gap:6px 18px}aside#menu .c0{display:flex;gap:18px;align-items:baseline;padding-top:8px}aside#menu .c0 small{display:none}aside#menu .c0 a{font-size:18px}aside#menu .c0 .tk{font-size:15px;margin-top:0}}

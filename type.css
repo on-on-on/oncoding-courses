@@ -1,0 +1,6 @@
+/* 글자 크기와 굵기. 안내 페이지의 글자는 모두 여기 단계만 쓴다. 바꾸고 싶으면 이 파일만 고친다
+   --t1 과목 제목 · --t1s 개강안내·시험 일정·취업안내 제목 · --n 큰 숫자 · --t2 구역 제목 · --t3 작은 구역 제목 · --t4 항목 이름 · --t5 본문 · --t6 보조 설명 · --t7 맨 아래 학원 정보
+   굵기: --w1 제목 · --wn 큰 숫자 · --w0 본문과 설명 */
+:root{--t1:clamp(72px,6.67vw,110px);--t1s:clamp(52px,4.72vw,78px);--n:clamp(48px,4.45vw,72px);--t2:clamp(36px,3.34vw,54px);--t3:clamp(25px,1.95vw,32px);--t4:clamp(19px,1.39vw,22px);--t5:17px;--t6:15px;--t7:13px;--w1:700;--wn:600;--w0:400}
+@media(max-width:899px){:root{--t1:min(48px,12.3vw);--t1s:min(42px,10.8vw);--n:min(40px,10.3vw);--t2:min(29px,7.45vw);--t3:22px;--t4:19px;--t5:16px;--t6:15px;--t7:13px}}
+h1,h2{font-weight:var(--w1)!important}
