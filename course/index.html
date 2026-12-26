@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<!-- 선생님 기기 통계 제외: 주소 뒤에 ?noga=1 로 한 번 접속(해제는 ?noga=0) -->
+<script>
+(function(){try{var q=location.search,d='; domain=.oncoding.co.kr; path=/; SameSite=Lax';
+ if(/[?&]noga=1/.test(q))document.cookie='noga=1; max-age=63072000'+d;
+ if(/[?&]noga=0/.test(q))document.cookie='noga=; max-age=0'+d;
+ if(/(^|; )noga=1/.test(document.cookie)){window['ga-disable-G-DPHFYXY52M']=true;window['ga-disable-G-LP5TG59CVL']=true;}
+}catch(e){}})();
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LP5TG59CVL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-LP5TG59CVL');
+</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>개강안내 · 온코딩컴퓨터학원</title>
+<link rel="stylesheet" href="../type.css">
+<link rel="icon" href="../icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../icon.png">
+<meta name="description" content="모집 중인 국비과정의 훈련기간과 수업시간, 상시모집 일반과정, 수강신청 절차를 안내합니다.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="온코딩컴퓨터학원">
+<meta property="og:title" content="개강안내 · 온코딩컴퓨터학원">
+<meta property="og:description" content="모집 중인 국비과정의 훈련기간과 수업시간, 상시모집 일반과정, 수강신청 절차를 안내합니다.">
+<meta property="og:image" content="https://edu.oncoding.co.kr/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="stylesheet" href="../info/common.css">
+<style>
+#list{position:relative}
+#stage{position:sticky;top:0;height:100vh;overflow:hidden;z-index:1}
+#light{position:absolute;inset:0}
+#desk{position:absolute;max-width:none}#sheet{position:absolute;left:0;top:0;transform-origin:0 0}
+#flow{position:relative;margin-top:-100vh;z-index:2;pointer-events:none}#flow a{pointer-events:auto}
+
+.r{position:relative;height:var(--rh)}
+#vig{position:absolute;left:0;right:0;bottom:0}
+.r .rl{position:absolute;height:1.5px;background:var(--dl);top:0;left:var(--x);width:calc(var(--ml) - var(--x))}.r .rr{position:absolute;height:1.5px;background:var(--dl);top:0;right:var(--x);left:var(--mr)}
+.r.on .rl,.r.on .rr{background:#8f9aa6}.r.on .rl::after{content:"";position:absolute;right:-7px;top:-6.5px;width:15px;height:15px;border-radius:50%;background:var(--da)}
+.L{position:absolute;left:var(--x);top:22px;width:calc(var(--ml) - var(--x) - 30px)}.G{position:absolute;right:var(--x);top:22px;width:calc(100% - var(--mr) - var(--x) - 34px)}
+.dt{font-size:var(--n);font-weight:var(--wn);letter-spacing:-.055em;line-height:1.02;font-variant-numeric:proportional-nums;margin-left:-.03em}
+.nm{font-size:var(--t4);margin-top:16px;line-height:1.26}.sb{font-size:var(--t5);color:var(--dm);margin-top:8px}
+.bd{display:flex;gap:12px;margin-top:6px;font-size:var(--t5);font-weight:600;color:#c3ccd6}.bd .hot{color:var(--da)}
+.lb{font-size:var(--t6);color:var(--dm);display:block}.vl{display:block;font-size:var(--t4);font-weight:600;letter-spacing:-.025em;line-height:1.35;white-space:nowrap}.sm{font-size:var(--t6);color:#c3ccd6;display:block}
+.G>div+div{margin-top:20px}
+.r .btn{margin-top:24px}.r:not(.on) .btn{background:none;color:var(--dw);border:1px solid var(--dm)}
+#after{background:#fff;color:var(--ink);position:relative;z-index:6;padding:clamp(76px,8.6vw,130px) var(--x) clamp(70px,8vw,120px)}
+#after h2{font-size:var(--t3);letter-spacing:-.034em}
+.eh{display:flex;justify-content:space-between;align-items:flex-end;gap:20px 40px;flex-wrap:wrap}.dkb{background:var(--ink);color:#fff}
+ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);margin-top:52px;border-top:2px solid var(--ink)}
+ol li{position:relative;padding:34px 30px 0 0}ol li::before{content:"";position:absolute;left:0;top:-9.5px;width:17px;height:17px;border-radius:50%;background:var(--ink)}ol li:last-child::before{background:var(--acc)}
+ol b{display:block;font-size:var(--t4);font-weight:600;letter-spacing:-.022em;line-height:1.3}ol p{font-size:var(--t5);color:var(--mut);margin-top:8px;max-width:15em}
+.nt{margin-top:56px;padding-top:22px;border-top:1px solid var(--ln);color:var(--mut);font-size:var(--t5);line-height:1.75}
+@media(min-width:900px){h1{font-size:var(--t1s)}}
+@media(max-width:899px){
+ h1{font-size:var(--t1s);letter-spacing:-.04em;top:80px}
+ .r .rr,.r.on .rl::after{display:none}.r .rl{right:var(--x);width:auto}
+ .L,.G{position:static;width:auto;padding-inline:var(--x)}.L{padding-top:16px;display:grid;grid-template-columns:auto 1fr;column-gap:18px;align-items:center}
+ .dt{font-size:var(--n)}.bd{margin:0;font-size:var(--t5);flex-direction:column;gap:0;line-height:1.4;justify-self:end;text-align:right}.nm{grid-column:1/3;font-size:var(--t4);margin-top:8px}.sb{grid-column:1/3;font-size:var(--t5);margin-top:2px}
+ .G{display:grid;grid-template-columns:1fr 1fr;margin-top:14px}.G>div+div{margin:0;padding-left:16px;border-left:1px solid var(--dl)}.lb,.sm{font-size:var(--t6)}.vl{font-size:var(--t4)}
+ .r .btn{grid-column:1/3;margin-top:16px;width:100%}
+ #stage{top:-70px;z-index:3;pointer-events:none}#flow{z-index:2}h1{z-index:4}
+ ol{display:block;margin-top:34px;border:0;border-left:2px solid var(--ink);margin-left:8px}ol li{padding:0 0 30px 26px}ol li:last-child{padding-bottom:0}ol li::before{left:-9.5px;top:7px}ol b{font-size:var(--t4)}ol p{font-size:var(--t5);margin-top:3px;max-width:none}
+ .eh .btn{width:100%}.nt{font-size:var(--t6);margin-top:34px}
+}
+
+.af{font-size:var(--t5);color:#c3ccd6;margin-top:14px}.af b{font-weight:600;color:var(--dw);margin-left:4px}@media(max-width:899px){.af{grid-column:1/3;font-size:var(--t5);margin-top:3px}}
+.rl,.rr{transition:background .35s}.r .rl::after{content:"";position:absolute;right:-7px;top:-6.5px;width:15px;height:15px;border-radius:50%;background:var(--da);transform:scale(0);transition:transform .35s cubic-bezier(.3,1.4,.5,1)}.r.on .rl::after{transform:none}
+.empty #stage,.flat #stage{display:none}.empty #flow,.flat #flow{margin-top:0}.empty .none{padding:0 var(--x) 90px}.flat h1{top:78px!important}
+#light{opacity:.1;transition:opacity 1.1s cubic-bezier(.3,0,.2,1)}#light.lit{opacity:1}
+.nx{display:grid;grid-template-columns:1fr 1fr;border-top:1.5px solid var(--ink,#15171b);margin:0 var(--x);background:#fff}.nx a{display:flex;align-items:baseline;gap:16px;padding:30px 0 34px}.nx a+a{border-left:1px solid var(--ln);padding-left:34px}.nx a:first-child{padding-right:34px}.nx b{font-size:var(--t4);font-weight:600;letter-spacing:-.03em}.nx span{font-size:var(--t5);color:var(--mut)}.nx .ic{margin-left:auto;align-self:center}
+@media(max-width:899px){.nx{display:block}.nx a,.nx a:first-child{padding:18px 0}.nx a+a{border:0;border-top:1px solid var(--ln);padding-left:0}.nx span{font-size:var(--t6)}}
+.nxw{background:#fff;color:var(--ink);position:relative;z-index:6}
+@media(min-width:900px) and (max-width:1180px){.rr .btn,.G .btn{padding:0 13px;gap:7px;font-size:var(--t6)}}
+</style>
+<style>@media(max-height:770px){#menu .s{display:grid;grid-template-columns:auto auto;justify-content:start;gap:12px 40px}}</style>
+<style>
+/* 상시모집 */
+.jump{position:absolute;z-index:4;left:var(--x);top:calc(clamp(18px,2.6vw,46px) + 98px + clamp(48px,4.7vw,78px)*1.2 + 16px);display:flex;gap:26px;font-size:var(--t5);font-weight:600;letter-spacing:-.01em}
+.jump a{color:#c3ccd6;padding:6px 0;border-bottom:1.5px solid var(--dl);transition:color .2s,border-color .2s}.jump a:hover{color:var(--dw);border-color:var(--da)}.none .jump,.jump[hidden]{display:none}
+.pmw{height:calc(var(--pmh) + var(--hold));scroll-margin-top:var(--pt)}.pm{position:sticky;top:var(--pt);height:var(--pmh)}
+.pm .dt{font-size:var(--t2);letter-spacing:-.045em;font-weight:600;line-height:1.16}
+.pm .nm{font-size:var(--t4);line-height:1.36}
+.pl{list-style:none;padding:0;margin-top:-6px}.pl li{position:relative}
+.pl a{display:block;padding:7px 0;color:#8f9aa6;font-size:var(--t4);font-weight:600;letter-spacing:-.022em;line-height:1.4;white-space:nowrap;transition:color .3s}.pl a:hover,.pl .now a{color:var(--dw)}
+.pl span{display:block;font-size:var(--t6);font-weight:var(--w0);letter-spacing:-.01em;color:#c3ccd6;max-height:0;opacity:0;overflow:hidden;transition:max-height .35s,opacity .3s}.pl .now span{max-height:1.5em;opacity:1}
+.pl li::before{content:"";position:absolute;left:-17px;top:18px;width:7px;height:7px;border-radius:50%;background:var(--da);transform:scale(0);transition:transform .3s}.pl .now::before{transform:none}
+.pm .btn{margin-top:14px}
+.way{margin-top:56px}.way+.way{margin-top:clamp(64px,6.4vw,96px)}
+.wh{display:flex;justify-content:space-between;align-items:center;gap:16px 40px;min-height:48px;flex-wrap:wrap}.wh h3{font-size:var(--t4)}
+.way ol{margin-top:26px}.lnb{background:none;color:var(--ink);border:1.5px solid var(--ink)}.lnb:hover{background:#eef0f2}
+#after .nt{margin-top:40px}
+.flat .pmw{height:auto}.flat .pm{position:relative;top:0}.flat .pl span{max-height:none;opacity:1}.flat .pl a{color:var(--dw)}.flat .pl li::before{display:none}
+@media(max-width:899px){
+ .jump{left:auto;right:var(--x);top:92px;gap:18px;font-size:var(--t5)}.jump a{padding:4px 0}
+ .pm .dt{font-size:var(--t2)}.pm .nm{font-size:var(--t4);margin-top:4px;line-height:1.4}.pm .G{display:block;margin-top:14px}
+ .pl{display:grid;grid-template-columns:1fr 1fr;margin:0;border-top:1px solid var(--dl)}.pl li{border-bottom:1px solid var(--dl)}.pl li:nth-child(even){padding-left:16px;border-left:1px solid var(--dl)}
+ .pl a{padding:9px 0;font-size:var(--t4);color:#a9b3be}.pl span,.pl .now span{max-height:none;opacity:1;font-size:var(--t6);color:var(--dm)}.pl li::before{left:auto;right:14px;top:18px}
+ .way{margin-top:34px}.way+.way{margin-top:52px}.wh .btn{width:100%}.way ol{margin-top:24px}
+}
+@media(min-width:900px) and (max-height:760px){.pl a{padding:4px 0;font-size:var(--t5)}.pl li::before{top:14px}.pm .btn{margin-top:10px;min-height:42px}}
+</style>
+<link rel="stylesheet" href="../menu.css">
+<style>.hr a.on{border-color:var(--da)!important}footer #contact{margin-top:0}</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="tel" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol><symbol id="arr" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol></svg>
+<header class="hd"><a href="../course/index.html">온코딩컴퓨터학원</a></header>
+<div class="hr"><a class="gl w on" href="#top" aria-current="page">개강안내</a><a class="gl w" href="../exam/index.html">시험 일정</a><a class="gl w" href="../job/index.html">취업안내</a><a class="gl w" href="../news/index.html">새 소식</a><a class="gl" href="tel:051-294-2202" aria-label="전화 상담 051-294-2202"><svg class="ic v"><use href="#tel"/></svg><span class="w">051-294-2202</span><span class="v">전화</span></a><button class="gl" id="mb" aria-expanded="false" aria-controls="menu"><i></i><span>메뉴</span></button></div>
+<aside id="menu" class="gl" aria-label="메뉴"><a class="k on" href="#top" aria-current="page">개강안내</a><a class="k" href="../exam/index.html">시험 일정</a><a class="k" href="../job/index.html">취업안내</a><a class="k" href="../news/index.html">새 소식</a><div class="s"><a href="https://oncoding.oncoding.co.kr/" target="_blank" rel="noopener">학원 홈페이지</a><a href="https://oncoding.oncoding.co.kr/about/index.html#way" target="_blank" rel="noopener">오시는 길</a></div><div class="c0"><small>전화 상담</small><a href="tel:051-294-2202">051-294-2202</a><a class="tk" href="https://talk.naver.com/w4dam6" target="_blank" rel="noopener">톡톡 문의</a></div></aside>
+<i id="top" style="position:absolute;top:0"></i><main id="list"><div id="stage" aria-hidden="true"><div id="light"><img id="desk" alt=""><div id="vig"></div><canvas id="sheet"></canvas></div></div><div id="cap"></div><h1>개강안내</h1><div id="flow"><div id="rows"></div></div></main>
+<section id="after"><h2>수강신청 절차</h2>
+<div class="way"><div class="wh"><h3>국비과정</h3><a class="btn dkb" href="https://www.work24.go.kr/hr/h/a/1100/selectIssuGudn.do" target="_blank" rel="noopener">국민내일배움카드 발급 신청 <svg class="ic"><use href="#arr"/></svg></a></div>
+<ol><li><b>카드 발급</b><p>고용24에서 국민내일배움카드를 신청합니다.</p></li><li><b>과정 확인</b><p>훈련기간과 수업시간을 확인합니다.</p></li><li><b>고용24 수강신청</b><p>과정을 신청하고 본인부담금을 결제합니다.</p></li><li><b>수업 시작</b><p>개강일부터 수업에 참여합니다.</p></li></ol>
+<div class="nt"><p>카드는 심사와 승인을 거쳐 받기까지 시간이 걸리므로 미리 신청하시기 바랍니다.</p><p>본인부담액은 카드 유형과 대상에 따라 다르며, 고용24 신청 화면에서 확인할 수 있습니다.</p></div></div>
+<div class="way"><div class="wh"><h3>일반과정 상시모집</h3><a class="btn lnb" href="https://talk.naver.com/w4dam6" target="_blank" rel="noopener">네이버 톡톡 문의 <svg class="ic"><use href="#arr"/></svg></a></div>
+<ol><li><b>상담</b><p>목표와 경험에 맞는 과정을 안내합니다.</p></li><li><b>일정 조율</b><p>가능한 요일과 시간을 맞춥니다.</p></li><li><b>등록</b><p>정한 과정과 일정으로 등록합니다.</p></li><li><b>수업 시작</b><p>개인별 진도에 맞춰 수업합니다.</p></li></ol></div></section>
+<div class="nxw"><nav class="nx" aria-label="이어서 보기"><a href="../exam/index.html"><b>시험 일정</b><span>접수와 시험 날짜</span><svg class="ic" aria-hidden="true"><use href="#arr"/></svg></a><a href="../job/index.html"><b>취업안내</b><span>자격증을 우대하는 공고</span><svg class="ic" aria-hidden="true"><use href="#arr"/></svg></a></nav></div>
+<footer><div class="wrap">
+<dl id="contact"><div><dt>전화</dt><dd class="t"><a href="tel:051-294-2202">051-294-2202</a></dd></div><div><dt>네이버 톡톡</dt><dd><a href="https://talk.naver.com/w4dam6" target="_blank" rel="noopener">톡톡 문의</a></dd></div><div><dt>카카오톡</dt><dd>온코딩컴퓨터학원 검색</dd></div><div><dt>오시는 길</dt><dd><a href="https://oncoding.oncoding.co.kr/about/index.html#way" target="_blank" rel="noopener" class="wy">부산 강서구 명지국제8로 234, 3층</a></dd></div></dl>
+<div class="law"><p><span><i>학원명</i><em>온코딩컴퓨터학원</em></span><span><i>학원등록번호</i><em>제2970호</em></span><a href="https://oncoding.oncoding.co.kr/guide/index.html#fee" target="_blank" rel="noopener">교습비 안내</a><a href="https://oncoding.oncoding.co.kr/guide/index.html#privacy" target="_blank" rel="noopener">개인정보 처리방침</a></p><p><span><i>주소</i><em>부산 강서구 명지국제8로 234, 3층</em></span><span><i>전화</i><em><a href="tel:051-294-2202">051-294-2202</a></em></span></p></div></div></footer>
+<script src="../info/data.js"></script>
+<script src="../info/common.js"></script>
+<script src="../info/suite.js"></script>
+<script src="../info/sheet.js"></script>
+<script src="../info/flow.js"></script>
+<script src="../design/gtq.js"></script>
+<script src="../cad/draw.js"></script>
+<script src="../ai/talk.js"></script>
+<script src="../code/road.js"></script>
+<script src="../info/open.js"></script>
+</body>
+</html>
